@@ -1,0 +1,55 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "agentforce-compliance"
+version = "0.1.0"
+description = "Audit-defensible AI agent decisions for regulated industries. Reviews Salesforce Agentforce and any LLM-based agent against codified compliance rules."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [
+    { name = "Abhay Kumar Maurya", email = "contact@agentforce-compliance.dev" }
+]
+keywords = ["ai", "agents", "compliance", "salesforce", "agentforce", "claude", "sebi", "fintech", "regtech"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Financial and Insurance Industry",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Office/Business :: Financial",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = [
+    "anthropic>=0.40.0",
+    "pydantic>=2.0",
+    "httpx>=0.25.0",
+]
+
+[project.optional-dependencies]
+openai = ["openai>=1.40.0"]
+postgres = ["psycopg2-binary>=2.9", "sqlalchemy>=2.0"]
+salesforce = ["simple-salesforce>=1.12"]
+dev = ["pytest>=7.0", "pytest-asyncio", "ruff", "mypy"]
+
+[project.urls]
+Homepage = "https://github.com/abhayla/agentforce-compliance"
+Documentation = "https://github.com/abhayla/agentforce-compliance#readme"
+Repository = "https://github.com/abhayla/agentforce-compliance"
+Issues = "https://github.com/abhayla/agentforce-compliance/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/agentforce_compliance"]
+
+[tool.hatch.build.targets.wheel.shared-data]
+"src/agentforce_compliance/rule_packs/data" = "agentforce_compliance/rule_packs/data"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"

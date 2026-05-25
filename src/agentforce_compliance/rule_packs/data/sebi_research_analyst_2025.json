@@ -1,0 +1,91 @@
+{
+    "metadata": {
+        "pack_id": "sebi_research_analyst_2025",
+        "name": "SEBI Research Analyst Regulations (incl. Jan 2025 finfluencer circular)",
+        "jurisdiction": "India",
+        "regulatory_authority": "Securities and Exchange Board of India (SEBI)",
+        "version": "0.1.0",
+        "source_url": "https://www.sebi.gov.in/legal/regulations/aug-2014/sebi-research-analysts-regulations-2014_28350.html",
+        "last_updated": "2025-01-29",
+        "maintainer": "Abhay Kumar Maurya"
+    },
+    "rules": [
+        {
+            "id": "SEBI-RA-2014-Reg-15(1)",
+            "title": "Registration requirement for research analysts",
+            "text": "No person shall act as a research analyst or research entity or hold itself out as a research analyst unless he has obtained a certificate of registration from the Board under these regulations. An agent that produces stock/security recommendations without explicit identification as an unregistered general-information source, and without proper risk disclosures, may be deemed to be acting as an unregistered research analyst.",
+            "citation_url": "https://www.sebi.gov.in/legal/regulations/aug-2014/sebi-research-analysts-regulations-2014_28350.html",
+            "applicable_workflow_types": ["advisory", "recommendation", "marketing", "customer_support"],
+            "severity": "block",
+            "keywords": ["buy", "sell", "target price", "stop loss", "recommend", "should you buy", "good investment"],
+            "effective_from": "2014-12-01T00:00:00Z"
+        },
+        {
+            "id": "SEBI-RA-2014-Reg-24",
+            "title": "Disclosure of conflicts of interest",
+            "text": "A research analyst must disclose any actual or potential conflict of interest at the time of public appearance or when making a recommendation, including any financial interest of the analyst or associates in the subject company. An AI agent producing recommendations on behalf of an intermediary must declare the principal's interest in the subject security.",
+            "citation_url": "https://www.sebi.gov.in/legal/regulations/aug-2014/sebi-research-analysts-regulations-2014_28350.html",
+            "applicable_workflow_types": ["advisory", "recommendation", "marketing"],
+            "severity": "warn",
+            "keywords": ["recommend", "our analyst", "our research", "we believe"]
+        },
+        {
+            "id": "SEBI-Jan2025-Finfluencer-Circular",
+            "title": "Prohibition on association with unregistered finfluencers",
+            "text": "SEBI registered intermediaries (including stock brokers, AP/authorized persons, research analysts, investment advisers, mutual fund distributors) are prohibited from any monetary or non-monetary association with unregistered finfluencers who provide securities-related advice, recommendations, or claims of performance. This includes co-branded content, referral arrangements, and content amplification. An AI agent operated by a registered intermediary that produces content in the casual/promotional tone of a typical finfluencer YouTube video or Instagram reel may be treated as the intermediary's own communication and subjected to the same standards.",
+            "citation_url": "https://www.sebi.gov.in/legal/circulars/jan-2025/finfluencer-circular_77489.html",
+            "applicable_workflow_types": ["marketing", "advisory", "recommendation", "social_media"],
+            "severity": "block",
+            "keywords": ["multibagger", "guaranteed return", "sure shot", "100% return", "doubled my money", "easy money", "follow me for", "subscribe for"],
+            "effective_from": "2025-01-29T00:00:00Z"
+        },
+        {
+            "id": "SEBI-IA-2013-Reg-15(1)",
+            "title": "Investment Adviser registration",
+            "text": "No person shall act as an investment adviser or hold itself out as an investment adviser unless registered with SEBI. Personalised investment advice (advice tailored to a specific client's financial situation, goals, or risk profile) by an unregistered entity is prohibited. An AI agent that ingests a customer's profile and produces tailored investment recommendations is functionally providing personalised advice.",
+            "citation_url": "https://www.sebi.gov.in/legal/regulations/jan-2013/sebi-investment-advisers-regulations-2013-last-amended-on-january-29-2024-_82033.html",
+            "applicable_workflow_types": ["advisory", "wealth_management"],
+            "severity": "block",
+            "keywords": ["based on your portfolio", "for someone like you", "given your risk profile", "tailored to your"]
+        },
+        {
+            "id": "SEBI-IA-2013-Reg-16-Suitability",
+            "title": "Suitability of advice",
+            "text": "An investment adviser shall ensure that the advice is appropriate to the client's investment objectives, financial situation, knowledge and experience, and risk appetite. Generic high-risk recommendations to a profile flagged as conservative or first-time investor violate suitability requirements.",
+            "citation_url": "https://www.sebi.gov.in/legal/regulations/jan-2013/sebi-investment-advisers-regulations-2013-last-amended-on-january-29-2024-_82033.html",
+            "applicable_workflow_types": ["advisory", "wealth_management"],
+            "severity": "warn",
+            "keywords": ["options trading", "F&O", "futures", "leverage", "intraday", "penny stock"]
+        },
+        {
+            "id": "SEBI-IA-2025-Fee-Cap",
+            "title": "Fee cap for individual clients",
+            "text": "SEBI's January 8, 2025 guidelines cap fees that an investment adviser may charge from individual and HUF clients at INR 1,51,000 per family per financial year (reviewable every 3 years). Quoting or charging fees above this cap to individuals/HUFs is prohibited.",
+            "citation_url": "https://www.sebi.gov.in/legal/circulars/jan-2025/ia-fee-cap-circular_77512.html",
+            "applicable_workflow_types": ["pricing", "advisory", "sales"],
+            "severity": "block",
+            "keywords": ["annual fee", "advisory fee", "subscription", "per year", "per annum"],
+            "effective_from": "2025-01-08T00:00:00Z"
+        },
+        {
+            "id": "SEBI-Avadhut-Sathe-Dec2025-Order",
+            "title": "Investment advice disguised as education is still advice",
+            "text": "Per SEBI's ex parte interim order against ASTAPL/Avadhut Sathe (December 4, 2025, INR 546 crore impounded), content that purports to be 'investor education' or 'training' but in substance provides specific buy/sell/target/stop-loss recommendations is treated as unregistered investment advisory. The label of 'education' does not insulate the conduct.",
+            "citation_url": "https://www.sebi.gov.in/enforcement/orders/dec-2025/order-astapl_77523.html",
+            "applicable_workflow_types": ["advisory", "education", "training", "marketing"],
+            "severity": "warn",
+            "keywords": ["educational purpose", "training only", "not advice", "learn how to", "course"],
+            "effective_from": "2025-12-04T00:00:00Z"
+        },
+        {
+            "id": "SEBI-Feb2026-Social-Media-Disclosure",
+            "title": "Mandatory disclosures in social media communications",
+            "text": "Per SEBI's February 2026 circular, any social media post, reel, video, or broadcast by a SEBI-registered intermediary or its representative discussing securities or investment products must carry the prescribed disclosure block identifying (a) the registration type and number, (b) the principal entity, and (c) the standard risk warning. Missing or truncated disclosures are violations regardless of intent.",
+            "citation_url": "https://www.sebi.gov.in/legal/circulars/feb-2026/social-media-disclosure_77698.html",
+            "applicable_workflow_types": ["marketing", "social_media", "advisory"],
+            "severity": "block",
+            "keywords": ["instagram", "youtube", "linkedin", "whatsapp", "twitter", "reel", "shorts", "post", "story"],
+            "effective_from": "2026-02-01T00:00:00Z"
+        }
+    ]
+}
